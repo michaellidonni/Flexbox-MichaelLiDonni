@@ -1,0 +1,49 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: #000000;
+  color: white;
+  text-align: center;
+}
+
+.image {
+  width: 600px;
+  aspect-ratio: 1/1;
+}
+
+.p-2 {
+  position: relative;
+  margin-bottom: 5px;
+}
+
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition-duration: .5s;
+  background-color: #686464;
+  padding-top: 300px;
+  padding-left: 300px;
+  
+}
+
+.p-2:hover .overlay {
+  transition-duration: .5s;
+  opacity: 1;
+}
+
+.text {
+  font-size: 20px;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+h1 {
+  font-size: 100px;
+}
